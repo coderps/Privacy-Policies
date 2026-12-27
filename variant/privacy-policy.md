@@ -2,7 +2,7 @@
 
 Effective date: 27 December 2026
 Developer: Prax Labs, contact: labsprax@gmail.com
-Package: com.panelverse.app
+Package: com.praxlabs.variant
 
 Variant is an unofficial, fan-made index of comic book characters, the comics, films, series and games they appear in, with quizzes, games, news and home-screen widgets. It is not affiliated with or endorsed by any publisher.
 
